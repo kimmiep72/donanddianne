@@ -87,17 +87,18 @@
   .photo-frame{
     width: 100%;
     aspect-ratio: 16/9;
-    background: repeating-linear-gradient(45deg, #eae5d8, #eae5d8 12px, #f2efe5 12px, #f2efe5 24px);
+    background: #eae5d8;
     border: 1px solid var(--line);
     border-radius: 4px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #a49d88;
-    font-size: 14px;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    overflow: hidden;
     margin-bottom: 24px;
+  }
+
+  .photo-frame img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 
   .gallery{
@@ -145,23 +146,30 @@
 
       <section>
         <h2>A photo or two</h2>
-        <div class="photo-frame">your favorite photo goes here</div>
+        <div class="photo-frame">
+          <img src="assets/photos/general/maandpasantamonica.jpg" alt="Ma and Pa in Santa Monica" loading="lazy">
+        </div>
       </section>
 
       <section>
         <h2>Moments</h2>
         <div class="gallery">
-          <div class="photo-frame">photo</div>
-          <div class="photo-frame">photo</div>
-          <div class="photo-frame">photo</div>
-          <div class="photo-frame">photo</div>
+          <div class="photo-frame">
+            <img src="assets/photos/general/maandpabowl.JPG" alt="Ma and Pa" loading="lazy">
+          </div>
+          <div class="photo-frame">
+            <img src="assets/photos/general/maandpadrink.jpg" alt="Ma and Pa" loading="lazy">
+          </div>
+          <div class="photo-frame">
+            <img src="assets/photos/general/maandpajoke.JPG" alt="Ma and Pa laughing" loading="lazy">
+          </div>
+          <div class="photo-frame">
+            <img src="assets/photos/general/maandpapeace.JPG" alt="Ma and Pa" loading="lazy">
+          </div>
         </div>
       </section>
 
-      <section>
-        <h2>Get in touch</h2>
-        <p>you@donanddianne.com</p>
-      </section>
+     
 
     </div>
   </main>
